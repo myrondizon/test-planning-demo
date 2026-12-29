@@ -1,0 +1,24 @@
+1. Given user has added several products to the cart
+When user checks out with complete customer information
+And user finishes the order
+Then the order summary should show the correct products and totals
+And the order confirmation should appear
+And the cart should be empty
+
+2. Given user is on the customer information page
+When user leaves the first name empty
+And user clicks continue
+Then user should stay on the customer information page
+And validation prompt should appear
+
+3. Given user is on the customer information page
+When user leaves the last name empty
+And user clicks continue
+Then user should stay on the customer information page
+And validation prompt should appear
+
+4. Given user is on the customer information page
+When user leaves the postal code empty
+And user clicks continue
+Then user should stay on the customer information page
+And validation prompt should appear
