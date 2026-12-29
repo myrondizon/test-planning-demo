@@ -31,3 +31,8 @@ When suspended user inputs credentials
 And user clicks login
 Then user should not be logged in
 And error prompt should appear
+
+7. Given user is on the login page
+When user has inputted valid username and invalid password
+And user clicks login button
+Then the whole error message should fit inside its container

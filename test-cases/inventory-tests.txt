@@ -1,0 +1,12 @@
+1. Given user is on the inventory page
+When user sorts products by name
+Then products should be listed in the chosen alphabetical order
+
+2. Given user is on the inventory page
+When user sorts products by price
+Then products should be listed in the chosen price order
+
+3. Given user is on the inventory page
+When user adds products to the cart
+And user removes one of the products
+Then the cart badge should show the correct number of products
